@@ -1,0 +1,5 @@
+sentence,attractor,mean RT (ms),attractor retrieved (%),failed (%)
+grammatical,sg,257,1,0
+grammatical,pl,223,0,0
+ungrammatical,sg,934,0,0
+ungrammatical,pl,762,51,0
